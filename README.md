@@ -1,19 +1,27 @@
 # Hi, I'm Ravi Pal 👋
 
-**Software Engineer · Full-Stack Development · Cloud & AI**
+**Software Engineer | Full-Stack Development | Cloud & AI**
 
-I build modular, data-driven applications with a focus on maintainable backend services, intuitive user experiences and practical AI integrations. I am currently pursuing an M.Tech in Integrated Software Systems at BITS Pilani.
+I build practical full-stack applications with Java, Spring Boot, React and PostgreSQL. I'm pursuing an M.Tech in Integrated Software Systems at BITS Pilani, with a focus on software architecture and personalized recommendations.
 
-## Featured project — ShopVerse
+## ⭐ Featured project: ShopVerse
 
-[**ShopVerse →**](https://github.com/ravipal5/ShopVerse) is my flagship M.Tech dissertation project: a full-stack e-commerce platform exploring personalized product recommendations and context-aware shopping assistance.
+**My flagship project and independent M.Tech dissertation.** ShopVerse is an e-commerce prototype that combines a complete shopping experience with stock-aware product recommendations and an optional Gemini-powered shopping assistant.
 
-- **Storefront:** product discovery, search and filtering, cart, wishlist, checkout and order tracking.
-- **Intelligent discovery:** behavior-based product ranking, explainable recommendations and an optional Gemini-powered shopping assistant.
-- **Backend:** modular Spring Boot architecture, REST APIs, Spring Security, PostgreSQL and inventory management.
-- **Engineering:** automated tests, GitHub Actions CI, Docker Compose and documented recommendation evaluation.
+[**Explore ShopVerse**](https://github.com/ravipal5/ShopVerse) · [Download v1.0.0](https://github.com/ravipal5/ShopVerse/releases/tag/v1.0.0) · [Recommendation evaluation](https://github.com/ravipal5/ShopVerse#recommendation-evaluation)
 
-[Explore the source code](https://github.com/ravipal5/ShopVerse) · [View releases](https://github.com/ravipal5/ShopVerse/releases)
+| Area | What I built |
+| :--- | :--- |
+| Storefront | Search, filters, product details, cart, wishlist, checkout and order tracking |
+| Personalization | Activity-based ranking, category preferences, price-aware recommendations and feedback |
+| Backend | Modular Spring Boot services, REST APIs, PostgreSQL, authentication and inventory management |
+| Engineering | Docker Compose, automated backend and browser tests, GitHub Actions CI |
+
+### Research & evaluation
+
+I compared the earlier and preference-aware recommendation rankers on 24 fixed synthetic shopper scenarios. The updated ranker improved **NDCG@5 from 0.327 to 0.548** and Hit Rate@5 from 0.625 to 0.667.
+
+These are reproducible offline ranking results, not measured customer conversion or production outcomes. [Read the methodology and reproduction steps](https://github.com/ravipal5/ShopVerse#recommendation-evaluation).
 
 ## Technical toolkit
 
@@ -32,4 +40,4 @@ I build modular, data-driven applications with a focus on maintainable backend s
 
 ---
 
-My main focus is building and improving ShopVerse, while exploring new technologies through hands-on learning projects.
+ShopVerse is the project I actively develop and maintain. My other repositories are hands-on learning and experimentation.
